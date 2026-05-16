@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitGenius | Το Προσωπικό σου Πρόγραμμα</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Εισαγωγή Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="logo">FitGenius</div>
+        <nav>
+            <a href="#about">Πώς Δουλεύει</a>
+            <a href="#get-started" class="btn-nav">Ξεκίνα Τώρα</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Χτίσε το σώμα που θες, <br><span>με βάση τα δικά σου δεδομένα</span></h1>
+            <p>Η έξυπνη εφαρμογή που δημιουργεί το απόλυτο εβδομαδιαίο πρόγραμμα γυμναστικής και διατροφής, κομμένο και ραμμένο στα μέτρα σου.</p>
+            <a href="#get-started" class="btn-primary">Δημιούργησε το Πρόγραμμά σου</a>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section id="get-started" class="form-section">
+        <div class="form-container">
+            <h2>Πες μας για σένα</h2>
+            <p>Συμπλήρωσε τα στοιχεία σου για να υπολογίσουμε τις ανάγκες σου.</p>
+            
+            <form id="fitness-form">
+                <div class="input-group">
+                    <label for="name">Όνομα</label>
+                    <input type="text" id="name" placeholder="π.χ. Γιώργος" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="weight">Βάρος (κιλά)</label>
+                    <input type="number" id="weight" placeholder="π.χ. 80" min="40" max="200" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="goal">Βασικός Στόχος</label>
+                    <select id="goal" required>
+                        <option value="" disabled selected>Επίλεξε στόχο...</option>
+                        <option value="lose_fat">Απώλεια Λίπους</option>
+                        <option value="muscle_mass">Αύξηση Μυϊκής Μάζας (Όγκος)</option>
+                        <option value="maintenance">Διατήρηση / Γράμμωση</option>
+                        <option value="endurance">Αντοχή / Αθλητική Απόδοση</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="days">Διαθέσιμες Ημέρες στο Γυμναστήριο (ανά εβδομάδα)</label>
+                    <input type="number" id="days" placeholder="π.χ. 4" min="1" max="7" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Παραγωγή Προγράμματος</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 FitGenius Startup. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
